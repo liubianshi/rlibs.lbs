@@ -1,0 +1,30 @@
+Package: rlib.lbs
+Title: Personal R Utilities for Research Projects
+Version: 0.0.0.9000
+Authors@R:
+    person(given = "Wei",
+           family = "Luo",
+           role = c("aut", "cre"),
+           email = "liu.bian.shi@gmail.com")
+Description: A personal collection of R helper functions reused across the
+    maintainer's research projects. Built on top of data.table for fast
+    data manipulation, rlang for non-standard evaluation and error
+    signalling, purrr for functional iteration, and stringr for string
+    handling, with box for modular code loading.
+License: `use_mit_license()`
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    data.table,
+    purrr,
+    rlang,
+    stringr
+Suggests:
+    fs,
+    cachem,
+    memoise,
+    qs,
+    devtools,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0
